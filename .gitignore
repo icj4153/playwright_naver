@@ -1,0 +1,7 @@
+.env
+.env
+node_modules/
+results.json
+contact*.jpg
+playwright_naver/
+
